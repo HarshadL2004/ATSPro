@@ -1,0 +1,8 @@
+
+fastapi
+uvicorn
+spacy
+pymupdf
+fuzzywuzzy
+python-levenshtein
+python-multipart
